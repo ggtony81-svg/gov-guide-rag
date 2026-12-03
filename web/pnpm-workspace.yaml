@@ -1,0 +1,7 @@
+# pnpm 11 的设置放在这个文件里（package.json 里的 pnpm 字段已不再读取）
+packages:
+  - "."
+
+# 只放行 esbuild 的安装脚本（它只做二进制校验），其它依赖的脚本一律不跑
+allowBuilds:
+  esbuild: true
