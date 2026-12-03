@@ -49,3 +49,6 @@ _acl_recovery/
 # 运行日志与页面转储
 *.log
 实验/gov_guides/*.html
+
+# 验证 demo 的输出缓存（报告 md 保留）
+实验/verify_demo/out/*cache*.json
