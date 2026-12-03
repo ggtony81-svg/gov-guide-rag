@@ -15,3 +15,37 @@ data/repos/
 
 # Generated indexes (reproducible from src/parse_repo.py)
 data/index/
+
+# md 转 Word/PDF：便携版 pandoc 200+ MB，示例输出是生成物，都不入库
+tools/md2office/bin/
+tools/md2office/示例/
+
+# ---- 2026-12-03 提交前审计：以下为旧数据、生成物或外部文献 ----
+# 旧数据源（河北南和）与探索数据，现系统只用苏州 60 事项
+data/gov_guides/nanhe/
+data/gov_guides/jiangsu_nanjing.jsonl
+# 生成缓存与中间结果（保留 queries*.jsonl 与 split.json）
+data/cache/
+data/gold/*cache*.json
+data/gold/judge_candidates.json
+data/gold/judge_results*.json
+data/gold/reject_features.json
+data/gold/rerank_cache.json
+# md→Word/PDF 中间物与模板抽取，均可重新生成
+_converted/
+docs/_kaiti_text.txt
+# 外部文献 PDF/DOCX，体积大且不参与构建
+知网/
+论文参考.pdf
+论文参考2.pdf
+论文参考1118.docx
+# 前端构建产物
+web/dist/
+# 与项目无关的恢复文件、来源不明的旧 Word、导出测试残留、备份
+_acl_recovery/
+.doc
+医疗急救服务-材料清单.txt
+2305006348-王凯-开题报告-改重排前备份.docx
+# 运行日志与页面转储
+*.log
+实验/gov_guides/*.html
