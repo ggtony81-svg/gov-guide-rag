@@ -1,0 +1,571 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>苏州政务服务 · 智能导办（原型）</title>
+<style>
+  :root{
+    --blue:#1f5fbf; --blue-2:#3b82f6; --blue-bg:#eef4ff;
+    --bg:#f5f7fb; --card:#fff; --line:#e3e8f1;
+    --text:#1e293b; --muted:#64748b; --green:#0f9d58; --orange:#ea8a0b;
+    --radius:10px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    font-family:"Microsoft YaHei","PingFang SC",-apple-system,"Segoe UI",sans-serif;
+    background:var(--bg); color:var(--text); font-size:14px; line-height:1.7;
+  }
+  a{color:inherit;text-decoration:none}
+  .topbar{
+    height:60px; background:#fff; border-bottom:1px solid var(--line);
+    display:flex; align-items:center; gap:28px; padding:0 32px;
+    position:sticky; top:0; z-index:10;
+  }
+  .brand{display:flex; align-items:center; gap:10px; font-size:16px; font-weight:700}
+  .logo{
+    width:32px;height:32px;border-radius:8px;background:var(--blue);color:#fff;
+    display:flex;align-items:center;justify-content:center;font-size:16px;font-weight:700;
+  }
+  .nav{display:flex;gap:4px;margin-left:12px}
+  .nav a{padding:6px 14px;border-radius:8px;color:#334155;font-size:14px}
+  .nav a:hover{background:var(--blue-bg);color:var(--blue)}
+  .nav a.on{background:var(--blue-bg);color:var(--blue);font-weight:700}
+  .spacer{flex:1}
+  .who{color:var(--muted);font-size:13px}
+  .who b{color:var(--text)}
+
+  main{max-width:1180px;margin:0 auto;padding:26px 24px 60px}
+  .view{display:none}
+  .view.on{display:block}
+
+  /* 首页 */
+  .hero{
+    background:linear-gradient(135deg,#1f5fbf,#3b82f6); color:#fff; border-radius:16px;
+    padding:40px 44px; margin-bottom:22px;
+  }
+  .hero h1{font-size:26px;font-weight:700;letter-spacing:.5px}
+  .hero p{margin-top:8px;opacity:.9;font-size:14px}
+  .searchbar{
+    margin-top:22px;background:#fff;border-radius:12px;padding:6px;
+    display:flex;gap:8px;box-shadow:0 8px 24px rgba(10,40,90,.18);
+  }
+  .searchbar input{
+    flex:1;border:0;outline:0;font-size:15px;padding:10px 14px;color:var(--text);
+    font-family:inherit;
+  }
+  .searchbar button{
+    border:0;background:var(--blue);color:#fff;border-radius:9px;padding:0 26px;
+    font-size:14px;cursor:pointer;font-family:inherit;
+  }
+  .chips{margin-top:14px;display:flex;gap:8px;flex-wrap:wrap}
+  .chip{
+    background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);
+    color:#fff;padding:4px 12px;border-radius:20px;font-size:13px;cursor:pointer;
+  }
+
+  .grid-2{display:grid;grid-template-columns:1.55fr 1fr;gap:18px}
+  #guide .grid-2{align-items:start}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px}
+  .card h3{font-size:15px;margin-bottom:14px;display:flex;align-items:center;gap:8px}
+  .card h3::before{content:"";width:4px;height:14px;border-radius:2px;background:var(--blue)}
+  .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+  .stat{background:#f8fafc;border:1px solid var(--line);border-radius:10px;padding:14px}
+  .stat b{display:block;font-size:22px;color:var(--blue);line-height:1.3}
+  .stat span{font-size:12px;color:var(--muted)}
+
+  .news-item{padding:10px 0;border-bottom:1px dashed var(--line);display:flex;gap:10px}
+  .news-item:last-child{border:0}
+  .tag{font-size:11px;padding:1px 7px;border-radius:4px;background:var(--blue-bg);color:var(--blue);white-space:nowrap;height:20px;line-height:18px}
+  .tag.gray{background:#f1f5f9;color:#64748b}
+  .news-item p{font-size:13.5px;color:#334155}
+  .news-item time{font-size:12px;color:#94a3b8}
+
+  /* 对话 */
+  .chat{display:flex;flex-direction:column;gap:16px}
+  .bubble-user{
+    align-self:flex-end;background:var(--blue);color:#fff;padding:10px 16px;
+    border-radius:14px 14px 4px 14px;max-width:70%;
+  }
+  .answer{border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;background:#fff}
+  .answer .head{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+  .answer .head .name{font-size:16px;font-weight:700}
+  .answer .meta{color:var(--muted);font-size:13px;margin-bottom:12px}
+  .kv{display:grid;grid-template-columns:70px 1fr;gap:6px 10px;font-size:13.5px}
+  .kv dt{color:var(--muted)}
+  .kv dd{color:#334155}
+  .mat-list{margin:8px 0 0 0;font-size:13px;color:#334155}
+  .mat-list li{margin-left:20px}
+  .notice-box{
+    margin-top:14px;border:1px solid #fde68a;background:#fffbeb;border-radius:8px;
+    padding:10px 14px;font-size:13.5px;color:#92400e;
+  }
+  .notice-box b{color:#b45309}
+  .cite{
+    display:inline-block;font-size:11px;color:var(--blue);background:var(--blue-bg);
+    border-radius:4px;padding:0 4px;vertical-align:super;line-height:16px;
+  }
+  .sources{margin-top:12px;padding-top:10px;border-top:1px dashed var(--line);font-size:12px;color:var(--muted)}
+  .sources div{margin-top:2px}
+  .refuse{border:1px solid #fecaca;background:#fef2f2;border-radius:8px;padding:14px 16px;color:#991b1b;font-size:13.5px}
+  .refuse b{color:#b91c1c}
+
+  /* 检索过程 */
+  .step{margin-bottom:14px}
+  .step .t{font-size:12px;color:var(--muted);margin-bottom:6px;display:flex;justify-content:space-between}
+  .bar{height:22px;background:#f1f5f9;border-radius:5px;overflow:hidden;position:relative}
+  .bar i{display:block;height:100%;background:linear-gradient(90deg,#93c5fd,#3b82f6)}
+  .bar span{position:absolute;left:8px;top:0;line-height:22px;font-size:11.5px;color:#1e3a8a}
+  .score{font-variant-numeric:tabular-nums;color:#334155}
+  .pipeline{display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:12px;color:var(--muted);margin-bottom:14px}
+  .pipeline b{color:var(--blue);font-weight:700}
+  .arrow{color:#cbd5e1}
+
+  /* 通用页 */
+  .page-title{font-size:20px;font-weight:700;margin-bottom:4px}
+  .page-sub{color:var(--muted);font-size:13px;margin-bottom:18px}
+  .crumbs{font-size:12px;color:var(--muted);margin-bottom:10px}
+  .crumbs b{color:#334155}
+
+  table{width:100%;border-collapse:collapse;font-size:13px}
+  th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line)}
+  th{background:#f8fafc;color:var(--muted);font-weight:600;font-size:12px}
+  td.num{font-variant-numeric:tabular-nums}
+
+  .badge{font-size:11px;padding:1px 7px;border-radius:4px;background:#ecfdf5;color:#047857}
+  .badge.warn{background:#fff7ed;color:#c2410c}
+
+  .form-row{display:grid;grid-template-columns:90px 1fr;gap:10px;align-items:start;margin-bottom:12px}
+  .form-row label{color:var(--muted);font-size:13px;padding-top:8px}
+  .form-row input,.form-row textarea,.form-row select{
+    width:100%;border:1px solid var(--line);border-radius:8px;padding:8px 12px;
+    font-family:inherit;font-size:13.5px;color:var(--text);background:#fff;
+  }
+  .btn{border:0;background:var(--blue);color:#fff;border-radius:8px;padding:9px 22px;font-size:13.5px;cursor:pointer;font-family:inherit}
+  .btn.ghost{background:#fff;border:1px solid var(--line);color:var(--text)}
+
+  .notice-detail{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+  .notice-detail h2{font-size:18px;margin-bottom:8px}
+  .notice-detail .sub{font-size:12px;color:var(--muted);margin-bottom:16px}
+  .notice-detail p{margin-bottom:10px;color:#334155;font-size:14px}
+
+  .foot{max-width:1180px;margin:0 auto;padding:0 24px 40px;color:#94a3b8;font-size:12px}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand"><span class="logo">苏</span> 苏州市政务服务 · 智能导办</div>
+  <nav class="nav" id="nav">
+    <a href="#home">首页</a>
+    <a href="#guide">智能导办</a>
+    <a href="#item">事项详情</a>
+    <a href="#notice">通知公告</a>
+    <a href="#agent">导办员</a>
+    <a href="#admin">管理端</a>
+    <a href="#login">登录</a>
+  </nav>
+  <div class="spacer"></div>
+  <div class="who" id="who">未登录　|　<a href="#login" style="color:#1f5fbf">登录</a></div>
+</header>
+
+<main>
+
+  <!-- ================= 首页 ================= -->
+  <section id="home" class="view on">
+    <div class="hero">
+      <h1>用日常说法，把要办的事问清楚</h1>
+      <p>不用记事项全名。比如「失业了能领多久失业金」「医保卡里的钱能取出来吗」。</p>
+      <div class="searchbar">
+        <input value="买新房提取公积金要带什么材料">
+        <button>智能导办</button>
+      </div>
+      <div class="chips">
+        <span class="chip">失业金怎么领</span>
+        <span class="chip">生育补贴男方有吗</span>
+        <span class="chip">养老院怎么备案</span>
+        <span class="chip">二类医疗器械经营备案</span>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <h3>最新公告</h3>
+        <div class="news-item">
+          <span class="tag">指南变更</span>
+          <div>
+            <p>关于调整购买本地新建自住住房提取住房公积金申请材料的通知</p>
+            <time>2026-11-20 起施行</time>
+          </div>
+        </div>
+        <div class="news-item">
+          <span class="tag">服务调整</span>
+          <div>
+            <p>市级政务服务中心窗口办理时间调整公告</p>
+            <time>2026-11-10</time>
+          </div>
+        </div>
+        <div class="news-item">
+          <span class="tag gray">系统通知</span>
+          <div>
+            <p>办事指南知识库完成 2026 年第四季度更新</p>
+            <time>2026-11-01</time>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>知识库概况</h3>
+        <div class="stats">
+          <div class="stat"><b>60</b><span>市级事项</span></div>
+          <div class="stat"><b>241</b><span>知识块</span></div>
+          <div class="stat"><b>45</b><span>事项别名</span></div>
+          <div class="stat"><b>64</b><span>评测问题</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 智能导办 ================= -->
+  <section id="guide" class="view">
+    <div class="page-title">智能导办</div>
+    <div class="page-sub">答案只依据办事指南原文生成，每条事实标出处；指南里没有的，直接告诉你没写。</div>
+
+    <div class="grid-2">
+      <div class="chat">
+        <div class="bubble-user">买新房提取公积金要带什么材料</div>
+
+        <div class="answer">
+          <div class="head">
+            <span class="name">购买自住住房提取住房公积金—购买本地新建自住住房</span>
+            <span class="badge">已命中</span>
+          </div>
+          <div class="meta">办理部门：苏州市住房公积金管理中心　|　承诺办结：1 个工作日</div>
+
+          <dl class="kv">
+            <dt>办理地点</dt>
+            <dd>苏州市姑苏区平泷路 251 号城市生活广场（窗口 / 网上均可，到现场 0 次）<span class="cite">2</span></dd>
+            <dt>办理时间</dt>
+            <dd>上午 9:00–12:00，中午值班，下午 13:00–17:00（周一至周六）<span class="cite">2</span></dd>
+            <dt>办理时限</dt>
+            <dd>法定 3 个工作日，承诺 1 个工作日<span class="cite">2</span></dd>
+          </dl>
+
+          <div style="margin-top:12px;font-size:13.5px;color:#334155">
+            申请材料共 9 项<span class="cite">4</span>：
+            <ul class="mat-list">
+              <li>登记备案的购房合同或不动产权证书（1 份，必要）</li>
+              <li>购房款发票（1 份，必要）</li>
+              <li>身份证件（1 份，必要）</li>
+              <li>婚姻关系证明、户口簿、直系亲属关系证明等（非必要）</li>
+            </ul>
+          </div>
+
+          <div class="notice-box">
+            <b>最新通知：</b>自 2026 年 11 月 20 日起，申请材料新增《公积金提取承诺书》原件 1 份，须本人签字；其余材料不变。<span class="cite">1</span>
+          </div>
+
+          <div class="sources">
+            <div>[1] 通知公告 · 关于调整购买本地新建自住住房提取住房公积金申请材料的通知</div>
+            <div>[2] 购买自住住房提取住房公积金—购买本地新建自住住房 / 概览 · jszwfw.gov.cn</div>
+            <div>[4] 同一事项 / 申请材料 · jszwfw.gov.cn</div>
+          </div>
+        </div>
+
+        <div class="bubble-user">护照怎么办</div>
+        <div class="refuse">
+          <b>这个问题超出了苏州市本级公开办事指南的范围。</b><br>
+          知识库里只有「宣布护照作废」「外国人护照报失证明」，没有护照办理的指南，系统不会硬编一个答案。
+          建议拨打 12345 政务服务便民热线，或到窗口咨询。
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>检索过程</h3>
+        <div class="pipeline">
+          <span>别名扩展</span><span class="arrow">→</span>
+          <span><b>BM25</b></span><span class="arrow">+</span>
+          <span><b>向量</b></span><span class="arrow">→</span>
+          <span><b>合并</b></span><span class="arrow">→</span>
+          <span><b>重排</b></span>
+        </div>
+
+        <div class="step">
+          <div class="t"><span>BM25（词面）</span><span class="score">50.17</span></div>
+          <div class="bar"><i style="width:100%"></i><span>购买…自住住房 / 设定依据</span></div>
+        </div>
+        <div class="step">
+          <div class="t"><span>BGE 向量（语义）</span><span class="score">0.815</span></div>
+          <div class="bar"><i style="width:82%"></i><span>购买…自住住房 / 申请材料</span></div>
+        </div>
+        <div class="step">
+          <div class="t"><span>CrossEncoder 重排</span><span class="score">0.999</span></div>
+          <div class="bar"><i style="width:100%"></i><span>购买…自住住房 / 申请材料</span></div>
+        </div>
+
+        <table style="margin-top:6px">
+          <thead><tr><th>候选事项</th><th>BM25</th><th>向量</th><th>重排</th></tr></thead>
+          <tbody>
+            <tr><td>购买…本地新建自住住房</td><td class="num">50.2</td><td class="num">0.815</td><td class="num">0.999</td></tr>
+            <tr><td>缴存职工购买自住住房贷款</td><td class="num">31.6</td><td class="num">0.765</td><td class="num">0.992</td></tr>
+            <tr><td>出具贷款缴存使用证明</td><td class="num">27.9</td><td class="num">0.725</td><td class="num">0.985</td></tr>
+          </tbody>
+        </table>
+        <div style="margin-top:10px;font-size:12px;color:var(--muted)">单条检索约 3.2 秒（CPU）</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 事项详情 ================= -->
+  <section id="item" class="view">
+    <div class="page-sub" style="margin-bottom:6px">事项查询</div>
+    <div class="page-title">购买自住住房提取住房公积金—购买本地新建自住住房</div>
+    <div class="page-sub">苏州市住房公积金管理中心　·　行政确认　·　市级　·　到现场 0 次</div>
+
+    <div class="grid-2">
+      <div class="card">
+        <h3>申请材料</h3>
+        <table>
+          <thead><tr><th style="width:36px"></th><th>材料名称</th><th>来源</th><th>份数</th><th>是否必要</th></tr></thead>
+          <tbody>
+            <tr><td><input type="checkbox" checked></td><td>登记备案的购房合同或不动产权证书</td><td>政府部门核发</td><td class="num">1</td><td><span class="badge">必要</span></td></tr>
+            <tr><td><input type="checkbox" checked></td><td>购房款发票</td><td>其他</td><td class="num">1</td><td><span class="badge">必要</span></td></tr>
+            <tr><td><input type="checkbox"></td><td>身份证件</td><td>政府部门核发</td><td class="num">1</td><td><span class="badge">必要</span></td></tr>
+            <tr><td><input type="checkbox"></td><td>婚姻关系证明</td><td>政府部门核发</td><td class="num">1</td><td><span class="badge warn">非必要</span></td></tr>
+            <tr><td><input type="checkbox"></td><td>户口簿</td><td>政府部门核发</td><td class="num">1</td><td><span class="badge warn">非必要</span></td></tr>
+            <tr><td><input type="checkbox"></td><td>银行借记卡（存折）</td><td>申请人自备</td><td class="num">1</td><td><span class="badge warn">非必要</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="card">
+        <h3>材料清单核对</h3>
+        <p style="font-size:13px;color:var(--muted)">勾选你手上已有的材料，系统算还缺什么。</p>
+        <div style="margin:14px 0;font-size:13.5px">
+          共 <b>9</b> 项，已备 <b>2</b> 项，<span style="color:#b91c1c">缺 7 项</span>
+        </div>
+        <div style="background:#fef2f2;border:1px solid #fecaca;border-radius:8px;padding:10px 12px;font-size:12.5px;color:#991b1b">
+          其中 4 项由政府部门核发，一般不用自己提供：婚姻关系证明、户口簿、直系亲属关系证明、身份证件。
+        </div>
+        <div style="display:flex;gap:10px;margin-top:16px">
+          <button class="btn">导出文本清单</button>
+          <button class="btn ghost">查看办理流程</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 通知公告 ================= -->
+  <section id="notice" class="view">
+    <div class="page-title">通知公告</div>
+    <div class="page-sub">按事项关联的公告，发布后会进入该事项的问答证据。</div>
+
+    <div class="grid-2">
+      <div class="card">
+        <h3>公告列表</h3>
+        <div class="news-item">
+          <span class="tag">指南变更</span>
+          <div>
+            <p>关于调整购买本地新建自住住房提取住房公积金申请材料的通知</p>
+            <time>2026-11-20 起施行 · 苏州市住房公积金管理中心</time>
+          </div>
+        </div>
+        <div class="news-item">
+          <span class="tag">服务调整</span>
+          <div>
+            <p>市级政务服务中心窗口办理时间调整公告</p>
+            <time>2026-11-10 · 苏州市政务服务管理办公室</time>
+          </div>
+        </div>
+        <div class="news-item">
+          <span class="tag gray">系统通知</span>
+          <div>
+            <p>办事指南知识库完成 2026 年第四季度更新</p>
+            <time>2026-11-01 · 系统</time>
+          </div>
+        </div>
+      </div>
+
+      <div class="notice-detail">
+        <h2>关于调整购买本地新建自住住房提取住房公积金申请材料的通知</h2>
+        <div class="sub">苏州市住房公积金管理中心　·　2026-11-13 发布　·　2026-11-20 起施行</div>
+        <p>自 2026 年 11 月 20 日起，办理「购买本地新建自住住房提取住房公积金」时，申请材料新增《公积金提取承诺书》原件 1 份，须本人签字；其余材料不变。</p>
+        <p>咨询电话：12345。</p>
+        <p style="font-size:12px;color:#94a3b8">（本页为技术验证用演示数据，非真实政策）</p>
+        <div style="display:flex;gap:10px;margin-top:16px">
+          <button class="btn ghost">查看关联事项</button>
+          <button class="btn ghost">返回公告列表</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 管理端 ================= -->
+  <section id="admin" class="view">
+    <div class="page-title">管理端</div>
+    <div class="page-sub">检索调试看两路召回和重排的分数；发布会关联到事项的公告。</div>
+
+    <div class="grid-2">
+      <div class="card">
+        <h3>发布公告</h3>
+        <div class="form-row"><label>标题</label><input value="关于调整购买本地新建自住住房提取住房公积金申请材料的通知"></div>
+        <div class="form-row"><label>分类</label><input value="指南变更"></div>
+        <div class="form-row"><label>关联事项</label><input value="购买自住住房提取住房公积金—购买本地新建自住住房"></div>
+        <div class="form-row"><label>正文</label><textarea rows="4">自 2026 年 11 月 20 日起，申请材料新增《公积金提取承诺书》原件 1 份，须本人签字；其余材料不变。</textarea></div>
+        <button class="btn">发布</button>
+        <span style="margin-left:10px;font-size:12px;color:var(--muted)">发布后，问到该事项时会带出这条公告</span>
+      </div>
+
+      <div class="card">
+        <h3>检索调试</h3>
+        <div style="display:flex;gap:8px;margin-bottom:12px">
+          <input style="flex:1;border:1px solid var(--line);border-radius:8px;padding:8px 12px;font-family:inherit" value="买新房提取公积金要带什么材料">
+          <button class="btn">检索</button>
+        </div>
+        <table>
+          <thead><tr><th>结果</th><th>BM25</th><th>向量</th><th>重排</th></tr></thead>
+          <tbody>
+            <tr><td>购买…新建自住住房 / 申请材料</td><td class="num">50.2</td><td class="num">0.815</td><td class="num">0.999</td></tr>
+            <tr><td>购买…新建自住住房 / 受理条件</td><td class="num">46.9</td><td class="num">0.770</td><td class="num">0.992</td></tr>
+            <tr><td>缴存职工购买自住住房贷款</td><td class="num">31.6</td><td class="num">0.765</td><td class="num">0.992</td></tr>
+            <tr><td>出具贷款缴存使用证明</td><td class="num">27.9</td><td class="num">0.725</td><td class="num">0.985</td></tr>
+          </tbody>
+        </table>
+        <div style="margin-top:10px;font-size:12px;color:var(--muted)">共 241 个知识块参与召回</div>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:18px">
+      <h3>评测指标（52 条可答问题）</h3>
+      <div class="stats">
+        <div class="stat"><b>0.981</b><span>Top1 命中率</span></div>
+        <div class="stat"><b>1.000</b><span>前五召回率</span></div>
+        <div class="stat"><b>3.2s</b><span>单条检索（P50）</span></div>
+        <div class="stat"><b>12 / 12</b><span>无答案问题拒答</span></div>
+      </div>
+    </div>
+  </section>
+
+<!-- ================= 导办员 ================= -->
+  <section id="agent" class="view">
+    <div class="page-title">导办员工作台</div>
+    <div class="page-sub">系统答不上来的问题排在这里。答复后勾选「沉淀为常见问题」，下一轮同样的问题系统自己就能答。</div>
+
+    <div class="grid-2">
+      <div class="card">
+        <h3>待答复问题 <span class="badge warn" style="margin-left:6px">3 条</span></h3>
+        <table>
+          <thead><tr><th style="width:44px">编号</th><th>问题</th><th>系统为什么没答</th></tr></thead>
+          <tbody>
+            <tr style="background:#eef4ff">
+              <td>#1</td>
+              <td><b>护照怎么办</b></td>
+              <td style="font-size:12px;color:#b45309">候选均为护照作废、记录查询、外国人报失</td>
+            </tr>
+            <tr>
+              <td>#2</td>
+              <td>身份证丢了怎么补办</td>
+              <td style="font-size:12px;color:var(--muted)">候选均非身份证补办事项</td>
+            </tr>
+            <tr>
+              <td>#3</td>
+              <td>结婚登记需要什么材料</td>
+              <td style="font-size:12px;color:var(--muted)">候选均非结婚登记事项</td>
+            </tr>
+          </tbody>
+        </table>
+        <div style="margin-top:10px;font-size:12px;color:var(--muted)">按时间排序，越早的越靠前。答复后自动移出列表。</div>
+      </div>
+
+      <div class="card">
+        <h3>答复 #1 护照怎么办</h3>
+        <div style="font-size:12px;color:var(--muted);margin-bottom:6px">
+          系统猜的是：<span style="color:#b45309">宣布护照和其他出境入境证件作废</span>（不对）
+        </div>
+        <div class="form-row" style="grid-template-columns:70px 1fr">
+          <label>答复</label>
+          <textarea rows="5">护照要本人到公安出入境管理部门办，带身份证、照片回执，现场采集指纹。苏州各区分局出入境窗口都能受理，一般 7 到 10 个工作日取证。</textarea>
+        </div>
+        <label style="display:flex;align-items:center;gap:8px;font-size:13px;margin:6px 0 14px">
+          <input type="checkbox" checked style="width:auto">
+          沉淀为常见问题（写进知识库，下次能检索到）
+        </label>
+        <button class="btn">提交答复</button>
+        <span style="margin-left:10px;font-size:12px;color:var(--muted)">提交后 chunk 表 +1，需要重建一次索引</span>
+      </div>
+    </div>
+
+    <div class="grid-2" style="margin-top:18px">
+      <div class="card">
+        <h3>抽检系统答案</h3>
+        <p style="font-size:12px;color:var(--muted);margin-bottom:12px">随机抽几条已经答过的，看答得对不对。</p>
+
+        <div style="border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin-bottom:10px">
+          <div style="font-size:13px">问：医保卡里的钱能取出来吗</div>
+          <div style="font-size:12px;color:var(--muted);margin:4px 0 8px">答：基本医疗保险参保人员个人账户一次性支取，办结 1 个工作日…</div>
+          <button class="btn ghost" style="padding:2px 10px;font-size:12px">对</button>
+          <button class="btn ghost" style="padding:2px 10px;font-size:12px">错</button>
+          <button class="btn ghost" style="padding:2px 10px;font-size:12px">不全</button>
+        </div>
+
+        <div style="border:1px solid var(--line);border-radius:8px;padding:10px 12px">
+          <div style="font-size:13px">问：生二胎男方能领生育补贴吗</div>
+          <div style="font-size:12px;color:var(--muted);margin:4px 0 8px">答：苏州市男职工一次性生育补贴申领，法定 20 个工作日…</div>
+          <button class="btn ghost" style="padding:2px 10px;font-size:12px">对</button>
+          <button class="btn ghost" style="padding:2px 10px;font-size:12px">错</button>
+          <button class="btn ghost" style="padding:2px 10px;font-size:12px">不全</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>高频咨询（按事项）</h3>
+        <p style="font-size:12px;color:var(--muted);margin-bottom:12px">共 6 条问答记录，按召回的事项分组。</p>
+        <div class="bar" style="margin-bottom:8px"><i style="width:100%"></i><span>购买本地新建自住住房提取公积金　3 次</span></div>
+        <div class="bar" style="margin-bottom:8px"><i style="width:66%"></i><span>苏州市男职工一次性生育补贴申领　2 次</span></div>
+        <div class="bar" style="margin-bottom:8px"><i style="width:33%"></i><span>失业保险金申领　1 次</span></div>
+        <div class="bar" style="margin-bottom:8px"><i style="width:33%"></i><span>未命中（拒答）　1 次</span></div>
+        <div style="margin-top:12px;font-size:12px;color:var(--muted)">
+          未命中的问题可以直接去「待答复」里处理。
+        </div>
+      </div>
+    </div>
+  </section>
+
+<!-- ================= 登录 ================= -->
+  <section id="login" class="view">
+    <div style="max-width:420px;margin:40px auto">
+      <div class="card">
+        <h3>管理员 / 导办员登录</h3>
+        <p style="font-size:13px;color:var(--muted);margin-bottom:18px">
+          群众端不用登录，可以直接浏览事项、看公告、问问题。管理员管数据，导办员管回答质量，都需要登录。
+        </p>
+        <div class="form-row"><label>用户名</label><input value="agent"></div>
+        <div class="form-row"><label>密码</label><input type="password" value="123456"></div>
+        <button class="btn" style="width:100%;margin-top:8px">登 录</button>
+        <div style="margin-top:14px;font-size:12px;color:#94a3b8;line-height:1.9">
+          演示账号：<b style="color:#475569">agent / 123456</b>（导办员）<br>
+          <b style="color:#475569">admin / 123456</b>（管理员）<br>
+          账号由系统预置，不设注册页。
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<div class="foot">原型页面 · 数据来自本地技术验证（60 事项 / 241 知识块 / 64 条评测问题），非线上系统</div>
+
+<script>
+  const views = [...document.querySelectorAll('.view')];
+  const links = [...document.querySelectorAll('#nav a')];
+  function show(id){
+    if(!document.getElementById(id)) id = 'home';
+    views.forEach(v => v.classList.toggle('on', v.id === id));
+    links.forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + id));
+    window.scrollTo(0, 0);
+  }
+  window.addEventListener('hashchange', () => show(location.hash.slice(1)));
+  show(location.hash.slice(1) || 'home');
+</script>
+</body>
+</html>

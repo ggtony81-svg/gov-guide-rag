@@ -1,0 +1,281 @@
+[
+ {
+  "name": "襄都区",
+  "url": "https://www.xiangdu.gov.cn/",
+  "status": 200,
+  "links": [
+   [
+    "政务服务",
+    "http://xtqd.hbzwfw.gov.cn/"
+   ],
+   [
+    "政府信息公开指南",
+    "https://www.xiangdu.gov.cn/channel/list/18.html"
+   ],
+   [
+    "个人办事",
+    "http://www.hbzwfw.gov.cn/hbzw/threesxcx/itemList/gr_index.do?webId=76&zt=07&deptid="
+   ],
+   [
+    "法人办事",
+    "http://www.hbzwfw.gov.cn/hbzw/threesxcx/itemList/fr_index.do?webId=76&enterprise_zt=01&deptid="
+   ],
+   [
+    "公共服务",
+    "http://www.hbzwfw.gov.cn/hbzw/threesxcx/itemList/fw_index.do?webId=76"
+   ]
+  ]
+ },
+ {
+  "name": "信都区",
+  "url": "https://www.xindu.gov.cn/",
+  "status": 412,
+  "links": []
+ },
+ {
+  "name": "任泽区",
+  "url": "http://www.renze.gov.cn/",
+  "error": "challenge page"
+ },
+ {
+  "name": "南和区",
+  "url": "http://info.nanhe.gov.cn/",
+  "status": 200,
+  "links": [
+   [
+    "政务服务",
+    "http://xtnh.hbzwfw.gov.cn/"
+   ],
+   [
+    "权责和公共服务清单",
+    "http://info.nanhe.gov.cn/list/lm_list.jsp?pid=11086"
+   ],
+   [
+    "公共服务清单",
+    "http://info.nanhe.gov.cn/channelList/11089.html"
+   ],
+   [
+    "行政审批局",
+    "http://info.nanhe.gov.cn/list/orglist.jsp?orgCode=001001172"
+   ]
+  ]
+ },
+ {
+  "name": "南宫市",
+  "url": "https://www.nangong.gov.cn/",
+  "status": 200,
+  "links": [
+   [
+    "政务服务",
+    "http://xtng.hbzwfw.gov.cn/"
+   ]
+  ]
+ },
+ {
+  "name": "临城县",
+  "url": "https://www.lincheng.gov.cn/",
+  "status": 200,
+  "links": [
+   [
+    "政务服务",
+    "http://xtlc.hbzwfw.gov.cn"
+   ],
+   [
+    "临城县国有企业重大事项监督管理办法(试行)",
+    "https://www.lincheng.gov.cn/content/11053/65478.html"
+   ],
+   [
+    "政府信息公开指南",
+    "https://www.lincheng.gov.cn/xxgk/gkzn.jsp?orgCode=001001001&classId=11043"
+   ],
+   [
+    "县审批局",
+    "http://www.hbzwfw.gov.cn/hbzw/foursxcx/itemList/bm_index.do?webId=80&deptid=130522021"
+   ]
+  ]
+ },
+ {
+  "name": "隆尧县",
+  "url": "https://www.longyao.gov.cn/",
+  "status": 200,
+  "links": [
+   [
+    "政府信息公开指南",
+    "https://www.longyao.gov.cn/xxgk/gkzn.jsp?orgCode=001001001&classId=9"
+   ],
+   [
+    "基层政务公开事项目录",
+    "https://www.longyao.gov.cn/channel/list/14.html"
+   ]
+  ]
+ },
+ {
+  "name": "宁晋县",
+  "url": "https://www.ningjin.gov.cn/",
+  "status": 200,
+  "links": [
+   [
+    "政务服务",
+    "http://xtnj.hbzwfw.gov.cn/"
+   ],
+   [
+    "个人办事",
+    "http://www.hbzwfw.gov.cn/hbzw/foursxcx/itemList/gr_index.do?webId=85&zt=07&deptid="
+   ],
+   [
+    "法人办事",
+    "http://www.hbzwfw.gov.cn/hbzw/foursxcx/itemList/fr_index.do?webId=85&zt=01&deptid="
+   ],
+   [
+    "县审批局",
+    "http://www.hbzwfw.gov.cn/hbzw/foursxcx/itemList/gr_index.do?webId=85&zt=&deptid=130528034"
+   ],
+   [
+    "县审批局",
+    "http://www.hbzwfw.gov.cn/hbzw/foursxcx/itemList/fr_index.do?webId=85&zt=&deptid=130528034"
+   ],
+   [
+    "公共服务",
+    "http://www.hbzwfw.gov.cn/hbzw/foursxcx/itemList/gg_index.do?webId=85"
+   ]
+  ]
+ },
+ {
+  "name": "巨鹿县",
+  "url": "https://www.julu.gov.cn/",
+  "status": 200,
+  "links": [
+   [
+    "政务服务",
+    "http://xtjl.hbzwfw.gov.cn"
+   ],
+   [
+    "巨鹿县人民政府办公室关于公布巨鹿县人民政府2026年度重大行政决策事项目录的通知",
+    "https://www.julu.gov.cn/content/68314.html"
+   ],
+   [
+    "政府信息公开指南",
+    "https://www.julu.gov.cn/xxgk/gkzn.jsp?orgCode=001001001&classId=11043"
+   ],
+   [
+    "权责和公共服务清单",
+    "https://www.julu.gov.cn/xxgk/list/lm_list.jsp?pid=11088"
+   ],
+   [
+    "政务服务",
+    "http://xtjl.hbzwfw.gov.cn/"
+   ],
+   [
+    "县审批局",
+    "http://www.hbzwfw.gov.cn/hbzw/threesxcx/itemList/gr_index.do?webId=86&zt=&deptid=130529019"
+   ],
+   [
+    "投资审批",
+    "http://www.hbzwfw.gov.cn/hbzw/threesxcx/itemList/fr_index.do?webId=86&enterprise_zt=05&deptid="
+   ],
+   [
+    "县审批局",
+    "http://www.hbzwfw.gov.cn/hbzw/threesxcx/itemList/fr_index.do?webId=86&enterprise_zt=&deptid=130529019"
+   ],
+   [
+    "公共服务",
+    "http://www.hbzwfw.gov.cn/hbzw/threesxcx/itemList/fw_index.do?webId=86"
+   ]
+  ]
+ },
+ {
+  "name": "平乡县",
+  "url": "http://www.pingxiang.gov.cn/",
+  "status": 200,
+  "links": []
+ },
+ {
+  "name": "新河县",
+  "url": "http://www.xinhe.gov.cn/",
+  "status": 200,
+  "links": [
+   [
+    "政务服务",
+    "http://xtxh.hbzwfw.gov.cn/"
+   ],
+   [
+    "个人办事",
+    "http://www.hbzwfw.gov.cn/hbzw/foursxcx/itemList/gr_index.do?webId=88&zt=07&deptid="
+   ],
+   [
+    "法人办事",
+    "http://www.hbzwfw.gov.cn/hbzw/foursxcx/itemList/fr_index.do?webId=88&zt=01&deptid="
+   ]
+  ]
+ },
+ {
+  "name": "威县",
+  "url": "https://www.weixian.gov.cn/",
+  "status": 200,
+  "links": [
+   [
+    "政务服务",
+    "http://xtwx.hbzwfw.gov.cn/"
+   ],
+   [
+    "威县人民政府办公室关于公布威县人民政府2026年度重大行政决策事项目录的通知",
+    "https://www.weixian.gov.cn/single/263/79615.html"
+   ],
+   [
+    "《关于建立健全“高效办成一件事”重点事项常态化推进机制的实施意见》政策解读",
+    "https://www.weixian.gov.cn/single/271/72649.html"
+   ],
+   [
+    "个人办事",
+    "http://www.hbzwfw.gov.cn/hbzw/threesxcx/itemList/gr_index.do?webId=91&zt=07&deptid="
+   ],
+   [
+    "法人办事",
+    "http://www.hbzwfw.gov.cn/hbzw/threesxcx/itemList/fr_index.do?webId=91&enterprise_zt=01&deptid="
+   ],
+   [
+    "县行政审批局",
+    "http://www.hbzwfw.gov.cn/hbzw/foursxcx/itemList/gr_index.do?webId=91&zt=&deptid=130533017"
+   ],
+   [
+    "县行政审批局",
+    "http://www.hbzwfw.gov.cn/hbzw/foursxcx/itemList/fr_index.do?webId=91&zt=&deptid=130533017"
+   ],
+   [
+    "公共服务",
+    "http://www.hbzwfw.gov.cn/hbzw/foursxcx/itemList/gg_index.do?webId=91"
+   ]
+  ]
+ },
+ {
+  "name": "临西县",
+  "url": "https://www.linxi.gov.cn/",
+  "status": 200,
+  "links": [
+   [
+    "政务服务",
+    "http://xtlx.hbzwfw.gov.cn/"
+   ],
+   [
+    "临西县设立OPC政务服务专区",
+    "https://www.linxi.gov.cn/single/12/80415.html"
+   ],
+   [
+    "权责清单",
+    "https://www.linxi.gov.cn/channel/list/23.html"
+   ],
+   [
+    "个人办事",
+    "http://www.hbzwfw.gov.cn/hbzw/foursxcx/itemList/gr_index.do?webId=92&zt=07&deptid="
+   ],
+   [
+    "法人办事",
+    "http://www.hbzwfw.gov.cn/hbzw/foursxcx/itemList/fr_index.do?webId=92&zt=01&deptid="
+   ],
+   [
+    "投资审批",
+    "http://www.hbzwfw.gov.cn/hbzw/foursxcx/itemList/fr_index.do?webId=92&zt=05&deptid="
+   ]
+  ]
+ }
+]

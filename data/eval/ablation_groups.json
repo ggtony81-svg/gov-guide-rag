@@ -1,0 +1,82 @@
+{
+ "B": {
+  "n": 52,
+  "P@1": 0.981,
+  "R@5": 1.0,
+  "MRR": 0.987,
+  "field_coverage": {
+   "办理地点": 0.808,
+   "办理时限": 1.0,
+   "申请材料": 0.846
+  },
+  "p50_s": 0.02,
+  "p95_s": 0.03,
+  "elapsed_s": 3.3,
+  "config": {
+   "use_bm25": false,
+   "use_vec": true,
+   "use_rerank": false,
+   "use_alias": false
+  }
+ },
+ "C": {
+  "n": 52,
+  "P@1": 0.827,
+  "R@5": 1.0,
+  "MRR": 0.913,
+  "field_coverage": {
+   "办理地点": 0.712,
+   "办理时限": 0.962,
+   "申请材料": 0.846
+  },
+  "p50_s": 0.02,
+  "p95_s": 0.02,
+  "elapsed_s": 1.2,
+  "config": {
+   "use_bm25": true,
+   "use_vec": true,
+   "use_rerank": false,
+   "use_alias": false
+  }
+ },
+ "D": {
+  "n": 52,
+  "P@1": 0.942,
+  "R@5": 1.0,
+  "MRR": 0.971,
+  "field_coverage": {
+   "办理地点": 0.808,
+   "办理时限": 1.0,
+   "申请材料": 0.865
+  },
+  "p50_s": 4.43,
+  "p95_s": 6.86,
+  "elapsed_s": 229.6,
+  "config": {
+   "use_bm25": true,
+   "use_vec": true,
+   "use_rerank": true,
+   "use_alias": false
+  }
+ },
+ "E": {
+  "n": 52,
+  "P@1": 0.981,
+  "R@5": 1.0,
+  "MRR": 0.99,
+  "field_coverage": {
+   "办理地点": 0.808,
+   "办理时限": 1.0,
+   "申请材料": 0.865
+  },
+  "p50_s": 4.28,
+  "p95_s": 5.75,
+  "elapsed_s": 213.7,
+  "config": {
+   "use_bm25": true,
+   "use_vec": true,
+   "use_rerank": true,
+   "use_alias": true
+  }
+ }
+}

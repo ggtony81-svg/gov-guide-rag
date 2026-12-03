@@ -1,0 +1,1576 @@
+{
+ "articles": 116,
+ "items": 104,
+ "field_counts": {
+  "事项名称": 27,
+  "受理条件": 9,
+  "申请材料": 19,
+  "办结时限": 14,
+  "经办单位": 15,
+  "联系电话": 116,
+  "办理地点": 14,
+  "服务渠道": 6
+ },
+ "items_list": [
+  {
+   "name": "企业职工退休“一件事一次办” 办事指南 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11049/64447.html",
+   "published": "2023-12-08",
+   "fields": {
+    "事项名称": false,
+    "受理条件": true,
+    "申请材料": true,
+    "办结时限": true,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": true,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "灵活就业“一件事一次办”",
+   "url": "http://info.nanhe.gov.cn/content/11049/64435.html",
+   "published": "2023-12-08",
+   "fields": {
+    "事项名称": true,
+    "受理条件": true,
+    "申请材料": true,
+    "办结时限": true,
+    "经办单位": true,
+    "联系电话": true,
+    "办理地点": true,
+    "服务渠道": true
+   }
+  },
+  {
+   "name": "民政局部门权责基础清单 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11049/63050.html",
+   "published": "2023-11-21",
+   "fields": {
+    "事项名称": false,
+    "受理条件": true,
+    "申请材料": true,
+    "办结时限": true,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": true,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "关于印发药品和医用耗材集中采购公共服务  事项清单的通知 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11076/52803.html",
+   "published": "2021-08-30",
+   "fields": {
+    "事项名称": true,
+    "受理条件": false,
+    "申请材料": true,
+    "办结时限": true,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": true
+   }
+  },
+  {
+   "name": "人民政府办公室关于印发《邢台市南和区全面推行证明事项告知承诺制工作实施方案》的通知【邢南政办发〔2021〕】 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/52859.html",
+   "published": "2021-06-23",
+   "fields": {
+    "事项名称": true,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "绿化工程设计方案审批服务事项办事依据、条件、程序等公开 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11061/41853.html",
+   "published": "2020-06-10",
+   "fields": {
+    "事项名称": false,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "绿化用地审批服务事项办事依据、条件、程序等公开 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11061/41852.html",
+   "published": "2020-06-10",
+   "fields": {
+    "事项名称": false,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "审批服务事项审批依据、条件、程序等公开 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11061/41787.html",
+   "published": "2020-06-08",
+   "fields": {
+    "事项名称": false,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "供电公司公共服务事项及依据、条件、程序等公开 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11089/41496.html",
+   "published": "2020-06-02",
+   "fields": {
+    "事项名称": false,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "公安局公共服务事项及依据、条件、程序等公开 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11089/41470.html",
+   "published": "2020-06-02",
+   "fields": {
+    "事项名称": false,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "扶贫办公共服务事项及依据、条件和程序等公开 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11089/41462.html",
+   "published": "2020-06-02",
+   "fields": {
+    "事项名称": false,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "县残联公共服务事项清单及办理依据、条件和程序等公开 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11089/41445.html",
+   "published": "2020-06-02",
+   "fields": {
+    "事项名称": false,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "场监管局公共服务事项及依据、条件、程序等公开 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11089/41509.html",
+   "published": "2020-06-02",
+   "fields": {
+    "事项名称": false,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "融媒体中心公共服务事项及依据、条件、程序等公开 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11089/41507.html",
+   "published": "2020-06-02",
+   "fields": {
+    "事项名称": false,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "生态环境局南和县分局公共服务事项及依据、条件、程序等公开 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11089/41508.html",
+   "published": "2020-06-02",
+   "fields": {
+    "事项名称": false,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "统计局公共服务事项办事指南 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11043/41083.html",
+   "published": "2020-05-25",
+   "fields": {
+    "事项名称": true,
+    "受理条件": true,
+    "申请材料": true,
+    "办结时限": true,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": true,
+    "服务渠道": true
+   }
+  },
+  {
+   "name": "法律援助申请指南 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11076/39195.html",
+   "published": "2020-03-30",
+   "fields": {
+    "事项名称": false,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": true,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "中国人民银行南和县支行个人征信报告查询办事指南 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11046/27126.html",
+   "published": "2018-05-31",
+   "fields": {
+    "事项名称": false,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": true,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "中国人民银行南和支行国库集中支付代理银行资格认定办事指南 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11046/27125.html",
+   "published": "2018-05-31",
+   "fields": {
+    "事项名称": false,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": true,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "中国人民银行南和县支行金融消费者投诉处理办事指南 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11046/27124.html",
+   "published": "2018-05-31",
+   "fields": {
+    "事项名称": false,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": true,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "行政服务大厅 社会事务区 办事指南 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11076/25501.html",
+   "published": "2017-10-11",
+   "fields": {
+    "事项名称": false,
+    "受理条件": false,
+    "申请材料": true,
+    "办结时限": true,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "行政服务大厅  城管交通服务区 办事指南 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11076/25499.html",
+   "published": "2017-09-01",
+   "fields": {
+    "事项名称": false,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": true,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "宁可无言，也别话多 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11076/51363.html",
+   "published": "2021-05-28",
+   "fields": {
+    "事项名称": false,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "一辈子只做一件事为爱守护瘫痪丈夫十七年 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11076/32775.html",
+   "published": "2019-05-21",
+   "fields": {
+    "事项名称": false,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "“一件事一次办”服务指南（企业注销） - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11049/64475.html",
+   "published": "2023-12-15",
+   "fields": {
+    "事项名称": false,
+    "受理条件": true,
+    "申请材料": false,
+    "办结时限": true,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": true,
+    "服务渠道": true
+   }
+  },
+  {
+   "name": "“一件事一次办”办事指南（企业准营-餐饮） - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11049/64474.html",
+   "published": "2023-12-15",
+   "fields": {
+    "事项名称": false,
+    "受理条件": true,
+    "申请材料": true,
+    "办结时限": true,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": true,
+    "服务渠道": true
+   }
+  },
+  {
+   "name": "一件事一次办（企业开办）办事指南 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11049/64473.html",
+   "published": "2023-12-15",
+   "fields": {
+    "事项名称": false,
+    "受理条件": true,
+    "申请材料": true,
+    "办结时限": true,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": true,
+    "服务渠道": true
+   }
+  },
+  {
+   "name": "员工录用“一件事一次办”办事指南 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11049/64482.html",
+   "published": "2023-12-08",
+   "fields": {
+    "事项名称": false,
+    "受理条件": true,
+    "申请材料": true,
+    "办结时限": true,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "政府暨区政府办公室政府信息公开指南 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11043/37958.html",
+   "published": "2023-07-01",
+   "fields": {
+    "事项名称": false,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": true,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "人社局权责清单事项 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11087/62513.html",
+   "published": "2022-08-22",
+   "fields": {
+    "事项名称": false,
+    "受理条件": true,
+    "申请材料": true,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "东三召乡权力清单 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11049/45733.html",
+   "published": "2020-10-26",
+   "fields": {
+    "事项名称": true,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "东三召乡责任清单 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11049/45732.html",
+   "published": "2020-10-26",
+   "fields": {
+    "事项名称": true,
+    "受理条件": false,
+    "申请材料": true,
+    "办结时限": false,
+    "经办单位": true,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "乡镇审批服务事项清单 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11049/44343.html",
+   "published": "2020-09-12",
+   "fields": {
+    "事项名称": true,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "贾宋镇权力清单 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11049/45773.html",
+   "published": "2020-07-15",
+   "fields": {
+    "事项名称": true,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "教育局关于印发《邢台市南和区教育局随机抽查事项清单（2025年版）》的通知 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11061/68303.html",
+   "published": "2025-03-12",
+   "fields": {
+    "事项名称": false,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "烟草专卖局关于公布烟草专卖涉企行政检查主体清单、事项及标准、频次上限的通知 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11049/69787.html",
+   "published": "2025-12-14",
+   "fields": {
+    "事项名称": false,
+    "受理条件": false,
+    "申请材料": true,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "政务服务事项清单 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11087/69381.html",
+   "published": "2025-10-14",
+   "fields": {
+    "事项名称": false,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "烟草专卖局行政许可事项清单 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11049/68975.html",
+   "published": "2025-07-14",
+   "fields": {
+    "事项名称": false,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "承接部门及工作方式",
+   "url": "http://info.nanhe.gov.cn/content/11049/69009.html",
+   "published": "2025-06-30",
+   "fields": {
+    "事项名称": true,
+    "受理条件": false,
+    "申请材料": true,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "生态环境领域涉企行政检查事项清单(1) - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11061/68587.html",
+   "published": "2025-05-06",
+   "fields": {
+    "事项名称": false,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "涉企行政检查事项清单 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11061/68584.html",
+   "published": "2025-04-30",
+   "fields": {
+    "事项名称": false,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "实施依据",
+   "url": "http://info.nanhe.gov.cn/content/11061/68558.html",
+   "published": "2025-04-29",
+   "fields": {
+    "事项名称": true,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": true,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "水务局涉企行政检查事项清单 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11076/68532.html",
+   "published": "2025-04-24",
+   "fields": {
+    "事项名称": false,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "住建局涉企行政检查事项清单 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11061/68536.html",
+   "published": "2025-04-24",
+   "fields": {
+    "事项名称": false,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "医保局涉企行政检查事项清单 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11049/68539.html",
+   "published": "2025-04-24",
+   "fields": {
+    "事项名称": false,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "和阳镇人民政府涉企行政检查事项清单 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11061/68540.html",
+   "published": "2025-04-24",
+   "fields": {
+    "事项名称": false,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "公安局随机抽查事项清单（2025版） - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11049/68356.html",
+   "published": "2025-03-21",
+   "fields": {
+    "事项名称": false,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "事项类别",
+   "url": "http://info.nanhe.gov.cn/content/11061/68347.html",
+   "published": "2025-03-20",
+   "fields": {
+    "事项名称": true,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "河北省行政检查事项清单（2025年版） - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11061/68349.html",
+   "published": "2025-03-20",
+   "fields": {
+    "事项名称": false,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": true,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "河北省行政确认事项清单（2025年版） - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11061/68352.html",
+   "published": "2025-03-20",
+   "fields": {
+    "事项名称": false,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "设定和实施依据",
+   "url": "http://info.nanhe.gov.cn/content/11061/68353.html",
+   "published": "2025-03-20",
+   "fields": {
+    "事项名称": true,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "关于印发《邢台市南和区人力资源和社会保障局随机抽查事项清单（2025年版）》的通知 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11049/68355.html",
+   "published": "2025-03-20",
+   "fields": {
+    "事项名称": false,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "交通运输局随机抽查市场监管执法事项清单（2025年版） - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11061/68378.html",
+   "published": "2025-03-20",
+   "fields": {
+    "事项名称": false,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "乡镇行政处罚事项清单 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11061/68089.html",
+   "published": "2025-02-21",
+   "fields": {
+    "事项名称": false,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "设定依据",
+   "url": "http://info.nanhe.gov.cn/content/11061/68021.html",
+   "published": "2025-02-19",
+   "fields": {
+    "事项名称": true,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "水务局2025年抽查事项清单 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11076/68316.html",
+   "published": "2025-02-13",
+   "fields": {
+    "事项名称": false,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "河北省乡镇(街道)行政处罚事项赋权指导清单 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11061/67891.html",
+   "published": "2025-01-22",
+   "fields": {
+    "事项名称": false,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "《河北省乡镇（街道）行政处罚事项赋权指导清单（2024年版）》 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11061/68028.html",
+   "published": "2025-01-22",
+   "fields": {
+    "事项名称": false,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "河北省行政确认事项清单（2024年版） - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11061/67561.html",
+   "published": "2024-12-31",
+   "fields": {
+    "事项名称": false,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "医疗保障行政执法事项清单(2024年版） - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11061/67493.html",
+   "published": "2024-12-23",
+   "fields": {
+    "事项名称": true,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": true,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "国务院关税税则委员会关于对美加征关税商品第十六次排除延期清单的公告 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11102/67415.html",
+   "published": "2024-11-29",
+   "fields": {
+    "事项名称": false,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "2024年南和区文化体育和旅游执法事项清单 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11061/68309.html",
+   "published": "2024-03-15",
+   "fields": {
+    "事项名称": false,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "委统战部抽查事项清单 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11070/64830.html",
+   "published": "2024-01-25",
+   "fields": {
+    "事项名称": false,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "关于印发《邢台市南和区司法局随机抽查其他行政执法事项清单（2024年版）》的通知 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11049/64825.html",
+   "published": "2024-01-22",
+   "fields": {
+    "事项名称": false,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "文化广电体育和旅游局行政权力清单 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11087/62543.html",
+   "published": "2023-03-08",
+   "fields": {
+    "事项名称": false,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": true,
+    "联系电话": true,
+    "办理地点": true,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "文化广电体育和旅游局权力事项和责任事项清单 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11088/62909.html",
+   "published": "2023-02-27",
+   "fields": {
+    "事项名称": false,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "李克强主持召开国务院常务会议 部署全面实行行政许可事项清单管理的措施 规范权力运行更大程度利企便民 决定实施企业信用风险 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11076/55457.html",
+   "published": "2022-01-05",
+   "fields": {
+    "事项名称": false,
+    "受理条件": false,
+    "申请材料": true,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "和阳镇权力清单 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11080/45716.html",
+   "published": "2020-10-20",
+   "fields": {
+    "事项名称": false,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "乡镇权力清单 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11087/69177.html",
+   "published": "2020-10-12",
+   "fields": {
+    "事项名称": false,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "发改局权力清单 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11087/40475.html",
+   "published": "2020-04-30",
+   "fields": {
+    "事项名称": false,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "公安局权力清单 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11087/40474.html",
+   "published": "2020-04-30",
+   "fields": {
+    "事项名称": false,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "交通运输局权力清单 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11087/40472.html",
+   "published": "2020-04-30",
+   "fields": {
+    "事项名称": false,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "教育局权力清单 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11087/40471.html",
+   "published": "2020-04-30",
+   "fields": {
+    "事项名称": false,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "政府办行政权力清单 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11087/40459.html",
+   "published": "2020-04-30",
+   "fields": {
+    "事项名称": false,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "司法局公共法律服务事项清单 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11089/40482.html",
+   "published": "2020-04-30",
+   "fields": {
+    "事项名称": false,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": true,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "行政审批局权力清单5.15 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11087/40473.html",
+   "published": "2020-04-30",
+   "fields": {
+    "事项名称": false,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "民政局权力清单 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11087/40470.html",
+   "published": "2020-04-28",
+   "fields": {
+    "事项名称": false,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "农业农村局权力清单 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11087/40469.html",
+   "published": "2020-04-28",
+   "fields": {
+    "事项名称": false,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "人力资源和社会保障局权力清单 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11087/40468.html",
+   "published": "2020-04-28",
+   "fields": {
+    "事项名称": false,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "财政局权力清单（新增代理记账） - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/42768.html",
+   "published": "2020-02-14",
+   "fields": {
+    "事项名称": false,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": true,
+    "经办单位": true,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "司法局、审批局在全市率先完成权力清单和责任清单动态调整工作 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11076/34786.html",
+   "published": "2019-09-30",
+   "fields": {
+    "事项名称": false,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "国土资源和规划局权力清单公示 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11049/36446.html",
+   "published": "2019-09-20",
+   "fields": {
+    "事项名称": false,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "住建局权力清单 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11049/34907.html",
+   "published": "2019-09-20",
+   "fields": {
+    "事项名称": false,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "政府办（人防办）权力清单 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11049/34906.html",
+   "published": "2019-09-20",
+   "fields": {
+    "事项名称": false,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "应急管理局权力清单 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11049/34905.html",
+   "published": "2019-09-20",
+   "fields": {
+    "事项名称": false,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "市场监督管理局权力清单 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11049/34904.html",
+   "published": "2019-09-20",
+   "fields": {
+    "事项名称": false,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "行政审批局权力清单 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11049/34890.html",
+   "published": "2019-09-20",
+   "fields": {
+    "事项名称": false,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "公安局权力清单公示 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11049/34889.html",
+   "published": "2019-09-20",
+   "fields": {
+    "事项名称": false,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "财政局权力清单公示 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11049/34887.html",
+   "published": "2019-09-20",
+   "fields": {
+    "事项名称": false,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "农业农村局权力清单公示 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11049/34894.html",
+   "published": "2019-09-20",
+   "fields": {
+    "事项名称": false,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "发改局权力清单公示 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11049/34888.html",
+   "published": "2019-09-20",
+   "fields": {
+    "事项名称": false,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "民政局权利清单公开 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11076/22942.html",
+   "published": "2017-07-07",
+   "fields": {
+    "事项名称": false,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "司法局权利、责任清单公开 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11076/21451.html",
+   "published": "2017-07-05",
+   "fields": {
+    "事项名称": false,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": true,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "编委办全力做好综合行政执法权力清单编制工作 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11076/20845.html",
+   "published": "2017-06-07",
+   "fields": {
+    "事项名称": false,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "编委办“精、细、全”做好综合行政执法权力清单编制工作 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11076/20758.html",
+   "published": "2017-05-31",
+   "fields": {
+    "事项名称": false,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "烟草专卖零售许可（电子烟）服务指南及流程图 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11049/69022.html",
+   "published": "2025-07-29",
+   "fields": {
+    "事项名称": false,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "烟草专卖零售许可证办理服务指南 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11049/69806.html",
+   "published": "2025-07-14",
+   "fields": {
+    "事项名称": false,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "交通运输局行政执法服务指南 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11061/68300.html",
+   "published": "2025-03-12",
+   "fields": {
+    "事项名称": false,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "统计调查数据查询、统计信息咨询服务指南 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11059/60926.html",
+   "published": "2023-06-26",
+   "fields": {
+    "事项名称": false,
+    "受理条件": false,
+    "申请材料": true,
+    "办结时限": true,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "生态环境局南和区分局行政执法服务指南 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11061/63001.html",
+   "published": "2023-04-13",
+   "fields": {
+    "事项名称": false,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "文化市场行政执法服务指南 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11061/48186.html",
+   "published": "2020-12-30",
+   "fields": {
+    "事项名称": false,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "银行账户开户许可证核发",
+   "url": "http://info.nanhe.gov.cn/content/11046/27120.html",
+   "published": "2018-05-31",
+   "fields": {
+    "事项名称": true,
+    "受理条件": false,
+    "申请材料": true,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "统计局三项制度--重大行政执法决定法制审核流程图、执法文书样本及服务指南 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/29650.html",
+   "published": "2018-05-08",
+   "fields": {
+    "事项名称": false,
+    "受理条件": false,
+    "申请材料": false,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  },
+  {
+   "name": "贾宋镇创新便民举措三部曲 - 邢台市南和区人民政府",
+   "url": "http://info.nanhe.gov.cn/content/11076/1047.html",
+   "published": "2013-09-05",
+   "fields": {
+    "事项名称": false,
+    "受理条件": false,
+    "申请材料": true,
+    "办结时限": false,
+    "经办单位": false,
+    "联系电话": true,
+    "办理地点": false,
+    "服务渠道": false
+   }
+  }
+ ]
+}

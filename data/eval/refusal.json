@@ -1,0 +1,32 @@
+{
+ "judge_model": "deepseek-chat（judge v2）",
+ "answerable": 52,
+ "no_answer": 15,
+ "correct_reject": 14,
+ "correct_reject_rate": 0.933,
+ "false_reject": 2,
+ "false_reject_rate": 0.038,
+ "miss_reject": 1,
+ "miss_reject_rate": 0.067,
+ "false_reject_cases": [
+  {
+   "qid": "q22",
+   "query": "残疾人有啥补贴",
+   "reason": "候选均为教育、创业、就业认证，非残疾人补贴咨询"
+  },
+  {
+   "qid": "q60",
+   "query": "残疾人有啥补贴可以领",
+   "reason": "候选均为特定补贴或认证，非通用补贴咨询"
+  }
+ ],
+ "miss_reject_cases": [
+  {
+   "qid": "q61",
+   "query": "公积金能用来付房租吗",
+   "top1": "购买自住住房提取住房公积金—购买本地新建自住住房",
+   "reason": "依据含房租超出比例可提取公积金，对应租房提取"
+  }
+ ],
+ "elapsed_s": 345.4
+}
