@@ -1,16 +1,15 @@
 """导办：把一句话描述收敛成 top-3 候选事项。
 
-只跑检索，不调大模型——所以几秒出结果，和「问答」是两条不同的链路：
-导办解决「我要办的是哪件事」，问答解决「这件事怎么办」。
-
-唯一例外：分数落在中间档（0.30–0.85）时问一次判定层。原因是实测里
-「生孩子男方能领补贴吗」0.724（对）和「结婚登记要带什么」0.704（错）
-只差 0.02，靠阈值分不开，只能让模型看事项名判断。
+导办和问答共用同一套检索与判定：先检索，再过判定层；判定通过才给候选，
+判定不通过就转人工。分数只用来提示“把握较高/一般”，不再决定是否跳过判定。
+泛问（如“残疾人有啥补贴”）没有单个对应事项，改为列 top3 候选，不按事项判死。
+这样同一句话从导办或问答进来，结论一致，不会出现“导办推候选、问答拒答”。
 """
 import re
 
 from app.rag import judge as judge_svc
 from app.rag import retriever as R
+from app.services.query_type import is_category_query
 
 KIND_ORDER = ("概览", "受理条件", "申请材料", "办理流程", "设定依据")
 
@@ -25,7 +24,7 @@ FIELD_PAT = {
 }
 
 HARD_LOW = 0.30      # 低于此分直接判「没有这件事」，省一次模型调用
-SURE = 0.85          # 高于此分不再问判定层
+SURE = 0.85          # 高于此分只影响提示语，不再跳过判定层
 
 
 def _fmt(text):
@@ -97,20 +96,30 @@ def guide(query, top_n=3, use_judge=True):
                 "个体户登记、户口迁移、身份证这类在区县或街道办理，市级库不收录。"
                 "建议换一种说法再试，或转人工留言。" % top1)
     else:
-        if top1 >= SURE:
-            level = "high"
-        else:
+        if is_category_query(query):
+            # 泛问没有单个对应事项，列 top3 候选，不按单个事项判死。
             level = "medium"
-            if use_judge:
-                j = judge_svc.judge(query, _judge_candidates(cands), use_cache=True)
-                if not j["can_answer"]:
-                    level = "low"
-                    hint = ("候选事项与你要办的事对不上（%s），系统不硬推。"
-                            "建议换一种说法，或转人工留言。" % (j.get("reason") or "判定为不相关"))
-        if level != "low":
+            hint = "这个问题可能涉及多个事项，请确认具体事项后查看完整指南。"
             items = _cards(r, cands, top_n)
-            if level == "medium":
-                hint = "匹配把握一般（最高分 %.2f），请确认是不是下面这件事。" % top1
+        else:
+            # 分数只决定提示语；可不可答由判定层统一决定，导办和问答共用这一个结论。
+            level = "high" if top1 >= SURE else "medium"
+            if use_judge:
+                try:
+                    j = judge_svc.judge(query, _judge_candidates(cands), use_cache=True)
+                except Exception as e:
+                    print("[warn] guide judge 失败，转人工：%s" % e)
+                    level = "low"
+                    hint = "判定服务暂时不可用，已转人工。请稍后重试。"
+                else:
+                    if not j["can_answer"]:
+                        level = "low"
+                        hint = ("候选事项与你要办的事对不上（%s），系统不硬推。"
+                                "建议换一种说法，或转人工留言。" % (j.get("reason") or "判定为不相关"))
+            if level != "low":
+                items = _cards(r, cands, top_n)
+                if level == "medium":
+                    hint = "匹配把握一般（最高分 %.2f），请确认是不是下面这件事。" % top1
 
     return {"query": query, "items": items, "expanded": trace["expanded"],
             "merged": trace["merged"], "confidence": level, "hint": hint,

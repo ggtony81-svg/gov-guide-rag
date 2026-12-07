@@ -1,7 +1,7 @@
 """登录与退出：三个角色共用一套。
 
 群众不登录；导办员和管理员用账号表里的账号，登录后拿到 token，放请求头 X-Token。
-密码加盐哈希、token 存内存——不引 JWT，技术清单里没有它。
+密码加盐哈希、token 存 MySQL 的 session 表——不引 JWT，技术清单里没有它。
 """
 from fastapi import APIRouter, Depends, HTTPException, Header
 from pydantic import BaseModel

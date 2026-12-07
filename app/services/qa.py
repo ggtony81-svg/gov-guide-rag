@@ -8,6 +8,10 @@ import time
 from app.core import db
 from app.rag import generate, judge
 from app.rag import retriever as R
+from app.services.query_type import is_category_query
+
+SERVICE_DOWN = ("系统暂时无法完成判定或生成，问题已转人工。"
+                "请稍后重试，或拨打 12345 政务服务便民热线。")
 
 
 def latest_notice(item_name):
@@ -50,6 +54,27 @@ def _top_items(cands, n=3):
     return out
 
 
+def _category_answer(cands, n=3):
+    """泛问没有单个对应事项：把 top3 事项列出来，不生成单一答案。"""
+    chosen, seen = [], set()
+    for c in cands:
+        if c.item in seen:
+            continue
+        seen.add(c.item)
+        chosen.append(c)
+        if len(chosen) >= n:
+            break
+    evidence = [{"item": c.item, "kind": c.kind, "text": c.text,
+                 "url": c.url, "dept": c.dept} for c in chosen]
+    lines = ["这个问题可能涉及以下事项，请选择具体事项查看办理指南："]
+    for i, c in enumerate(chosen, 1):
+        lines.append("%d. %s（%s）" % (i, c.item, c.dept or "办理部门见指南"))
+    lines.append("每个事项的办理地点、时限和材料可在事项详情或问答中继续查看。")
+    citations = [{"n": i, "item": e["item"], "kind": e["kind"], "url": e["url"]}
+                 for i, e in enumerate(evidence, 1)]
+    return "\n".join(lines), evidence, citations
+
+
 def _log(query, top_item, answer, citations, ev_count, refused, reason,
          judge_reason, latency_ms):
     try:
@@ -77,6 +102,25 @@ def _to_agent(query, top_item, reason):
         print("[warn] question 写入失败：%s" % e)
 
 
+def _judge_safe(query, cands, use_cache=True):
+    """判定服务失败时返回不可答，让问答走转人工，不把 500 抛给前端。"""
+    try:
+        return judge.judge(query, cands, use_cache=use_cache)
+    except Exception as e:
+        print("[warn] judge 失败，转人工：%s" % e)
+        return {"can_answer": False, "reason": "判定服务暂时不可用，已转人工",
+                "cached": False, "_error": True}
+
+
+def _generate_safe(query, evidence, use_cache=True):
+    """生成服务失败时返回空答案，由调用方转人工。"""
+    try:
+        return generate.generate(query, evidence, use_cache=use_cache)
+    except Exception as e:
+        print("[warn] generate 失败，转人工：%s" % e)
+        return {"grounded": False, "answer": "", "_error": True}
+
+
 def ask(query, use_cache=True):
     """返回结构化结果，接口层直接序列化。"""
     t0 = time.time()
@@ -84,17 +128,42 @@ def ask(query, use_cache=True):
     cands, trace = r.search(query)
     top_items = R.uniq_items(cands, 3)
 
-    judged = judge.judge(query, judge_candidates(cands), use_cache=use_cache)
+    # 泛问没有单个对应事项：列 top3 候选，不调用判定/生成，避免按事项粒度误拒。
+    if is_category_query(query) and cands and cands[0].rerank >= 0.30:
+        answer, evidence, citations = _category_answer(cands)
+        notice = latest_notice(top_items[0]) if top_items else None
+        latency = int((time.time() - t0) * 1000)
+        _log(query, top_items[0] if top_items else "", answer,
+             [c["n"] for c in citations], len(evidence), False,
+             "泛问，列出候选事项", "泛问，列出候选事项", latency)
+        return {
+            "query": query,
+            "refused": False,
+            "refuse_reason": "",
+            "answer": answer,
+            "citations": citations,
+            "evidence": [dict(e, n=i) for i, e in enumerate(evidence, 1)],
+            "top_items": _top_items(cands),
+            "judge": {"can_answer": True, "reason": "泛问，列出候选事项", "cached": False},
+            "notice": notice,
+            "latency_ms": latency,
+            "trace": trace,
+        }
+
+    judged = _judge_safe(query, judge_candidates(cands), use_cache=use_cache)
     notice = latest_notice(top_items[0]) if top_items else None
 
     evidence, answer, citations, refused, reason = [], "", [], False, ""
     if not judged["can_answer"]:
         refused, reason = True, judged.get("reason") or "候选事项与问题对不上"
-        answer = generate.REFUSAL_TEXT
+        answer = SERVICE_DOWN if judged.get("_error") else generate.REFUSAL_TEXT
     else:
         evidence = R.build_evidence(r, cands, notice=notice, n=4)
-        g = generate.generate(query, evidence, use_cache=use_cache)
-        if not g.get("grounded") or not (g.get("answer") or "").strip():
+        g = _generate_safe(query, evidence, use_cache=use_cache)
+        if g.get("_error"):
+            refused, reason = True, "生成服务暂时不可用，已转人工"
+            answer = SERVICE_DOWN
+        elif not g.get("grounded") or not (g.get("answer") or "").strip():
             refused, reason = True, "生成层判定证据不足"
             answer = generate.REFUSAL_TEXT
         else:

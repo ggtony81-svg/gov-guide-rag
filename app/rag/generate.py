@@ -1,7 +1,7 @@
 """带引用的答案生成：只用任务书里的「大语言模型 API」，走 OpenAI 兼容的 /chat/completions。
 
-约束写死在提示词里：只能依据证据、每条事实标编号、证据不够就不答。
-提示词是从 11/13 验证过的版本原样搬过来的，改一个字都要重跑评测。
+约束写死在提示词里：只能依据证据、每条事实标编号；事项对不上才整体不答，
+细节没写到时先回答能确认的部分，再说明缺什么，不硬编。
 """
 import hashlib
 import json
@@ -18,7 +18,9 @@ SYSTEM = (
     "1. 第一句说清要办的事项名称和办理部门；\n"
     "2. 分点写：办理地点与时间、办理时限、申请材料（证据里有才写，没有就不写）；\n"
     "3. 每条事实后标引用编号，如 [1][2]，编号必须来自证据；\n"
-    "4. 证据不足以回答就 grounded=false，answer 留空，不要猜；\n"
+    "4. 证据能确定事项、但问题中的某个细节（如领取期限、比例、具体天数）没有写到时，"
+    "先写证据能确认的信息，再用一句话说明「指南未写明该细节」，不要编造，也不要整体拒答；"
+    "只有连事项都对不上、或证据完全无法支持回答时，才返回 grounded=false，answer 留空；\n"
     "5. 证据里如果出现【通知公告】且和所问事项相关，必须在答案最后另起一段写"
     "「最新通知：……」，讲清变更内容并引用该条，不能让群众按旧指南准备材料。\n"
     '只输出 JSON：{"answer": "……", "citations": [1, 2], "grounded": true}'
@@ -33,6 +35,7 @@ REFUSAL_TEXT = (
 )
 
 _CACHE = config.CACHE_DIR / "gen_cache.json"
+PROMPT_VERSION = "v3-partial"   # 提示词改了必须换版本，否则旧缓存会把新逻辑挡掉
 
 
 def _cache():
@@ -97,8 +100,8 @@ def format_evidence(ev):
 
 def generate(query, evidences, use_cache=True, max_tokens=800):
     """返回 {answer, citations, grounded, elapsed, cached}，citations 已过滤越界编号。"""
-    key = hashlib.sha1((query + "||" + "||".join(e["text"] for e in evidences))
-                       .encode("utf-8")).hexdigest()
+    key = hashlib.sha1((PROMPT_VERSION + "||" + query + "||" +
+                        "||".join(e["text"] for e in evidences)).encode("utf-8")).hexdigest()
     cache = _cache() if use_cache else {}
     if key in cache:
         out = dict(cache[key])

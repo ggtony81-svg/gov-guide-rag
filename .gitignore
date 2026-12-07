@@ -52,3 +52,9 @@ _acl_recovery/
 
 # 验证 demo 的输出缓存（报告 md 保留）
 实验/verify_demo/out/*cache*.json
+
+# 论文装配中间物
+build/
+
+# 临时调试与装配产物（可整体删除）
+_scratch/
