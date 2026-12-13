@@ -108,7 +108,7 @@ onMounted(() => {
         </div>
       </div>
 
-      <div v-if="result.top_items.length" class="card block">
+      <div v-if="!result.refused && result.top_items.length" class="card block">
         <h3>候选事项（重排后）</h3>
         <div class="tops">
           <div v-for="(t, i) in result.top_items" :key="t.item" class="top">
